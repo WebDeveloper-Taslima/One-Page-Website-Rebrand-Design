@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tims Rümpel-Team — Entrümpelung zum Festpreis · Familienbetrieb</title>
+<meta name="description" content="Diskrete, gründliche und termingerechte Entrümpelungen zum fairen Festpreis. Haushaltsauflösung, Wohnungsauflösung, Firmenauflösung — Familienbetrieb seit über 15 Jahren." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/jpeg" href="assets/logo.jpeg" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============= NAVBAR ============= -->
+<header class="navbar">
+  <div class="navbar-top">
+    <div class="navbar-top-inner">
+      <div class="navbar-top-left">
+        <span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Mo–Sa 7:30–20:00 Uhr</span>
+        <span>Kostenlos &amp; unverbindlich</span>
+        <span>Festpreisgarantie</span>
+      </div>
+      <div class="navbar-top-right">
+        <a href="mailto:info@tims-ruempel-team.de"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>info@tims-ruempel-team.de</a>
+        <a href="https://wa.me/+491723586927"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="navbar-main">
+    <a href="#" class="brand-link">
+      <img class="brand-logo" src="assets/logo.jpeg" alt="Tims Rümpel-Team Logo" />
+      <div>
+        <div class="brand-name">Tims Rümpel-Team</div>
+        <div class="brand-tag">Entrümpelung · Familienbetrieb</div>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#vorteile">Vorteile</a>
+      <a href="#bewertungen">Bewertungen</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+491723586927" class="btn btn-primary nav-call">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0172 3586 927
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü">
+        <svg id="iconMenu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="iconClose" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#leistungen">Leistungen</a>
+    <a href="#ueber-uns">Über uns</a>
+    <a href="#vorteile">Vorteile</a>
+    <a href="#bewertungen">Bewertungen</a>
+    <a href="#faq">FAQ</a>
+    <a href="#kontakt">Kontakt</a>
+  </div>
+</header>
+
+<!-- ============= HERO ============= -->
+<section class="hero">
+  <div class="hero-blob1"></div>
+  <div class="hero-blob2"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="hero-pulse"></span> Familienbetrieb · seit über 15 Jahren</div>
+      <h1>Entrümpelung zum <span class="accent">Festpreis</span> – fair, schnell, zuverlässig.</h1>
+      <p class="hero-lead">Ob Wohnung, Keller oder ganze Haushalte – wir schaffen Platz, wo Sie ihn brauchen. Tims Rümpel-Team steht für diskrete, gründliche und termingerechte Entrümpelungen zum fairen Festpreis.</p>
+      <div class="hero-ctas">
+        <a href="#kontakt" class="btn btn-amber">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Anfrage senden – 100% kostenlos
+        </a>
+        <a href="tel:+491723586927" class="btn btn-outline-white">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          0172 3586 927
+        </a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-trust-item"><span class="stars">★★★★★</span> 4.9 Ø ProvenExpert</div>
+        <div class="hero-trust-item"><span class="stars">★★★★★</span> 4.9 Ø Google</div>
+        <div class="hero-trust-item"><span class="stars">★★★★★</span> 4.8 Ø WerKenntDenBesten</div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image">
+        <img src="assets/hero-worker.jpg" alt="Tim vom Rümpel-Team" />
+      </div>
+      <div class="hero-badge-card">
+        <div class="hero-badge-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+        <div>
+          <div class="label">100% Festpreisgarantie</div>
+          <div class="sub">Keine versteckten Kosten</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-features">
+    <div class="hero-features-inner">
+      <div class="hero-feature"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76z"/><polyline points="9 12 11 14 15 10"/></svg><span>Festpreisgarantie</span></div>
+      <div class="hero-feature"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Versicherungsschutz</span></div>
+      <div class="hero-feature"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 12h14"/></svg><span>Wertanrechnung</span></div>
+      <div class="hero-feature"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><span>Besenreine Übergabe</span></div>
+      <div class="hero-feature"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Effektiv &amp; Schnell</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= SERVICES ============= -->
+<section id="leistungen" class="section section-muted">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Leistungen</span>
+      <h2 class="section-title">Unsere Leistungen im Überblick</h2>
+      <p class="section-sub">Unsere Leistungen umfassen nicht nur die Entrümpelung und Haushaltsauflösung, sondern auch eine umfassende Beratung, um sicherzustellen, dass Sie die bestmögliche Lösung für Ihre individuellen Bedürfnisse erhalten.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- ============= ABOUT ============= -->
+<section id="ueber-uns" class="section">
+  <div class="container">
+    <div class="about-block">
+      <div class="about-content">
+        <span class="eyebrow">Über uns</span>
+        <h2>Entrümpelung &amp; Auflösungen mit Tim – <span class="text-gradient">Familienbetrieb seit über 15 Jahren</span></h2>
+        <p>Tim und sein Team kümmern sich zuverlässig um Wohnungs-, Haushalts- und Hausauflösungen, Entrümpelungen aller Art sowie Transporte – schnell, diskret und sauber. Firmen- und Betriebsauflösungen gehören ebenso zu unserem Alltag.</p>
+        <p>Ob Wohnung, Haus, Keller, Dachboden, Garage, Lager oder Geschäftsräume: Wir räumen aus, sortieren, verwerten, entsorgen fachgerecht und übergeben auf Wunsch besenrein.</p>
+        <p class="highlight">Versprochen: Egal, wie viel zu räumen ist – Sie bekommen eine faire Lösung, zuverlässige Termine und einen entspannten Ablauf ohne Überraschungen.</p>
+        <div class="hero-ctas">
+          <a href="#kontakt" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Anfrage senden – 100% Kostenlos
+          </a>
+          <a href="tel:+491723586927" class="btn btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            0172 3586 927
+          </a>
+        </div>
+      </div>
+      <div class="about-image-wrap">
+        <img class="about-image" src="assets/about-van.jpg" alt="Entrümpelung mit Transporter" loading="lazy" />
+        <div class="about-badge">
+          <div class="num">15+</div>
+          <div class="lbl">Jahre Erfahrung</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-block reverse">
+      <div class="about-image-wrap">
+        <img class="about-image" src="assets/about-charity.jpg" alt="Soziale Einrichtungen" loading="lazy" />
+      </div>
+      <div class="about-content">
+        <span class="eyebrow">Nachhaltigkeit</span>
+        <h2>Entrümpeln mit Sinn – wertbewusst, fair und nachhaltig</h2>
+        <p>Tim macht Platz – und bewahrt Werte. Bei jeder Räumung prüfen wir sorgfältig, welche Gegenstände weiterverwendet, verkauft oder gespendet werden können.</p>
+        <p>Was sich verwerten lässt, rechnen wir transparent an; was noch Freude bereitet, <strong>geben wir an gemeinnützige Projekte</strong> und soziale Einrichtungen weiter. So entsteht aus Ordnung im eigenen Zuhause ein Mehrwert für andere – und die Umwelt wird geschont.</p>
+        <ul class="about-list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg> Faire Wertanrechnung</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg> Spenden an soziale Träger</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg> Umweltgerechte Trennung</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg> Zertifizierte Entsorgung</li>
+        </ul>
+        <div class="about-partners">
+          <span>Diakonie</span><span>AWO</span><span>Caritas</span><span>DRK</span><span>ASB</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= BENEFITS ============= -->
+<section id="vorteile" class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Vorteile</span>
+      <h2 class="section-title">Ihre Vorteile auf einen Blick</h2>
+      <p class="section-sub">Ob Firmenauflösung oder private Haushaltsauflösung – mit Tims Rümpel-Team sind Sie in besten Händen. Zuverlässige, transparente und lokal verankerte Dienstleistungen rund um Entrümpelung, Nachlassauflösung und mehr.</p>
+    </div>
+    <div class="benefits-grid" id="benefitsGrid"></div>
+  </div>
+</section>
+
+<!-- ============= TESTIMONIALS ============= -->
+<section id="bewertungen" class="section section-muted">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Bewertungen</span>
+      <h2 class="section-title">Kundenzufriedenheit, die für sich spricht</h2>
+      <p class="section-sub">Unsere Kundinnen und Kunden schätzen vor allem die zuverlässige, gründliche und schnelle Arbeitsweise unseres Teams.</p>
+      <div class="tm-rating-pill">
+        <span class="stars">★★★★★</span>
+        <span class="score">4.9 / 5</span>
+        <span class="basis">basierend auf Google &amp; ProvenExpert</span>
+      </div>
+    </div>
+    <div class="tm-grid" id="tmGrid"></div>
+  </div>
+</section>
+
+<!-- ============= FAQ ============= -->
+<section id="faq" class="section">
+  <div class="faq-wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="section-title">Häufig gestellte Fragen</h2>
+      <p class="section-sub">Antworten auf die wichtigsten Themen rund um Entrümpelung in Ihrer Nähe.</p>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============= CTA BAND ============= -->
+<section class="cta-band">
+  <div class="cta-blob"></div>
+  <div class="cta-inner">
+    <h2>Bereit, Platz zu schaffen?</h2>
+    <p>Holen Sie sich Ihr kostenloses und unverbindliches Festpreisangebot – wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+    <div class="cta-buttons">
+      <a href="#kontakt" class="btn btn-amber">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        Anfrage senden – 100% Kostenlos
+      </a>
+      <a href="tel:+491723586927" class="btn btn-outline-white">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0172 3586 927
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============= CONTACT ============= -->
+<section id="kontakt" class="section section-muted">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Kontakt</span>
+      <h2 class="section-title">Kostenloses Angebot und Besichtigung vor Ort!</h2>
+      <p class="section-sub">Wir schauen uns alles persönlich an und beraten Sie individuell – komplett kostenlos und unverbindlich.</p>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-head">
+          <div class="form-head-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
+          <h3>Kostenloses Angebot</h3>
+        </div>
+        <div class="field">
+          <label for="objekt">Was soll entrümpelt werden?</label>
+          <select id="objekt">
+            <option>Bitte auswählen</option>
+            <option>Wohnung</option><option>Haus</option><option>Gewerbe</option>
+            <option>Keller</option><option>Garage</option><option>Sonstiges</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="msg">Beschreiben Sie Ihre Anfrage *</label>
+          <textarea id="msg" required rows="4"></textarea>
+        </div>
+        <div class="field-row">
+          <div class="field"><label>Vor- und Nachname *</label><input type="text" required /></div>
+          <div class="field"><label>Telefon *</label><input type="tel" required /></div>
+          <div class="field"><label>Straße und Nr. *</label><input type="text" required /></div>
+          <div class="field"><label>E-Mail *</label><input type="email" required /></div>
+          <div class="field"><label>PLZ *</label><input type="text" required /></div>
+          <div class="field"><label>Ort *</label><input type="text" required /></div>
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox" id="agree" />
+          <span>Indem Sie dies auswählen, stimmen Sie der <a href="#">Datenschutzrichtlinie</a> zu.</span>
+        </label>
+        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Preis berechnen
+        </button>
+      </form>
+
+      <aside class="contact-side">
+        <div class="contact-hero">
+          <div class="contact-hero-inner">
+            <img src="assets/logo.jpeg" alt="Tim" />
+            <div>
+              <div class="role">Ihr Ansprechpartner</div>
+              <div class="name">Tim &amp; Team</div>
+            </div>
+          </div>
+        </div>
+        <a href="tel:+491723586927" class="contact-card">
+          <div class="contact-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><div class="ttl">0172 3586 927</div><div class="desc">Du erreichst uns telefonisch von Montag bis Samstag zwischen 7:30 und 20:00 Uhr.</div></div>
+        </a>
+        <a href="mailto:info@tims-ruempel-team.de" class="contact-card">
+          <div class="contact-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><div class="ttl">info@tims-ruempel-team.de</div><div class="desc">Schreib uns einfach eine E-Mail. Wir melden uns in der Regel innerhalb von 24 Stunden.</div></div>
+        </a>
+        <a href="https://wa.me/+491723586927" class="contact-card">
+          <div class="contact-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <div><div class="ttl">WhatsApp · 0172 3586 927</div><div class="desc">Schick uns Fotos oder Infos zu deinem Anliegen – auch abends oder am Wochenende.</div></div>
+        </a>
+        <div class="contact-map">
+          <iframe title="Karte" src="https://www.openstreetmap.org/export/embed.html?bbox=5.5,47.0,15.5,55.5&amp;layer=mapnik" loading="lazy"></iframe>
+        </div>
+      </aside>
+    </div>
+
+    <div class="contact-trust-grid">
+      <div class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76z"/><polyline points="9 12 11 14 15 10"/></svg><span>Kostenlos &amp; unverbindlich anfragen</span></div>
+      <div class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Kurzfristige Termine möglich</span></div>
+      <div class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 12h14"/></svg><span>Besenreine Übergabe</span></div>
+      <div class="trust-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>100% Festpreisgarantie</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= FOOTER ============= -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">
+        <img src="assets/logo.jpeg" alt="Tims Rümpel-Team" />
+        <div>
+          <div class="name">Tims Rümpel-Team</div>
+          <div class="tag">Familienbetrieb · seit über 15 Jahren</div>
+        </div>
+      </div>
+      <p class="footer-text">Diskret, gründlich und termingerecht – Entrümpelungen zum fairen Festpreis.</p>
+    </div>
+    <div>
+      <h4>Leistungen</h4>
+      <ul>
+        <li>Entrümpelung</li><li>Haushaltsauflösung</li><li>Wohnungsauflösung</li>
+        <li>Firmenauflösung</li><li>Transporte · Wertanrechnung</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <ul class="contact-ul">
+        <li><a href="tel:+491723586927"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0172 3586 927</a></li>
+        <li><a href="mailto:info@tims-ruempel-team.de"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> info@tims-ruempel-team.de</a></li>
+        <li><a href="https://wa.me/+491723586927"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <span>© <span id="year"></span> Tims Rümpel-Team. Alle Rechte vorbehalten.</span>
+      <div class="links"><a href="#">Impressum</a><a href="#">Datenschutz</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============= FLOATING ACTIONS ============= -->
+<div class="floating-actions">
+  <a href="https://wa.me/+491723586927" aria-label="WhatsApp" class="fa-whatsapp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </a>
+  <a href="tel:+491723586927" aria-label="Anrufen" class="fa-phone">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+  <a href="mailto:info@tims-ruempel-team.de" aria-label="E-Mail" class="fa-mail">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+  </a>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
